@@ -327,11 +327,6 @@ PromptOps AI is an intelligent prompt engineering platform designed to help user
 
 It combines prompt generation, prompt testing, prompt optimization, response evaluation, and prompt history management in one application.
 
-🎥 Project Demo
-
-Watch the complete demonstration of PromptOps:
-
-https://github.com/Gopi821/PromptOps_AI/raw/refs/heads/master/NIT7PM/New_project/10.PromptOps_AI/demo/PromptOps_AI_Demo.mp4
 
 ### Main Project Highlights
 
